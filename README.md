@@ -4,7 +4,7 @@
 **Name:** Cloe Lim    
 **Program:** Diploma in Cybersecurity & Digital Forensics  
 **Institution:** Ngee Ann Polytechnic, Singapore  
-**Year:** 2 (2025/26)
+**Year:** 3 (2026/27)
 
 ## About This Portfolio
 This repository serves as a comprehensive showcase of my technical projects and assignments from Year 2 of my Cybersecurity diploma program. Each project demonstrates practical application of security concepts and tools learned throughout the semester.
@@ -71,5 +71,3 @@ These projects were completed as part of:
 ## Connect With Me!
 - **GitHub:** [github.com/cloveryed](https://github.com/cloveryed)
 - **LinkedIn:** [LinkedIn](www.linkedin.com/in/cloe-lim-csf)
-
-*This portfolio is submitted as part of the Digital Portfolio Update assignment for Fundamentals for IT Professionals 3.*
